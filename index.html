@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#130611">
+<title>Our Love Story | Ahmed & Yaso</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Playfair+Display:wght@600;700&display=swap');
+:root{--pink:#ff4fa3;--rose:#ff9acb;--gold:#f6d48b;--bg:#10050f;--card:#211321;--muted:#d9bfd0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#421333 0,#160817 48%,#09040b 100%);color:#fff;font-family:Cairo,Tahoma,sans-serif;min-height:100vh;overflow-x:hidden}
+button,input{font:inherit}button{cursor:pointer}.hidden{display:none!important}
+.stars{position:fixed;inset:0;pointer-events:none;opacity:.25;background-image:radial-gradient(#fff 1px,transparent 1px),radial-gradient(#ff83c4 1px,transparent 1px);background-size:53px 53px,91px 91px;background-position:0 0,25px 30px;z-index:-1}
+#gate{min-height:100vh;display:grid;place-items:center;padding:22px}
+.lock,.card,.panel,.loginbox{background:linear-gradient(145deg,#260d25ee,#100710f2);border:1px solid #ff66b466;border-radius:26px;box-shadow:0 0 45px #ff279522,inset 0 0 25px #ff80c20b}
+.lock{width:min(100%,500px);padding:30px;text-align:center;position:relative;overflow:hidden}
+.crown{font-size:48px;filter:drop-shadow(0 0 12px #ffbb4d)}.english{font-family:'Playfair Display',serif;direction:ltr;color:#ff80bd;text-shadow:0 0 18px #ff3195;font-size:clamp(34px,8vw,48px);margin:6px 0}
+.sub{color:#f5c9df;line-height:1.9}.lock input{width:100%;padding:14px 18px;border-radius:16px;border:1px solid #ff78bb88;background:#100610;color:white;text-align:center;outline:none;font-size:20px;letter-spacing:2px;margin:10px 0}
+.btn{border:0;border-radius:30px;padding:12px 24px;margin-top:12px;color:#26081c;background:linear-gradient(90deg,#ff79bb,#ffd0e7);font-weight:900;box-shadow:0 0 22px #ff4fa344}
+.btn.gold{background:linear-gradient(135deg,#f4d28b,#bd8c42);color:#28170b}.btn.alt{background:#ffffff12;border:1px solid #ffffff25;color:#ffe5f1;box-shadow:none}
+.error{color:#ff9eaa;min-height:24px;margin-top:8px}.hint{font-size:12px;color:#d6a9c2;margin-top:13px}
+#app{width:min(100%,920px);margin:auto;padding:18px 16px 60px}.top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}.brand{font-weight:900;color:var(--gold);direction:ltr}.homebtn,.nav button{border:1px solid #ff6eb566;background:#ffffff10;color:#ffe5f1;border-radius:20px;padding:9px 14px}
+.hero{text-align:center;padding:30px 16px 20px}.hero h1{font-size:clamp(30px,7vw,48px);color:#ff8cc5;text-shadow:0 0 22px #ff3e9d;margin:8px 0}.hero p{color:#f5d3e5;line-height:1.9}
+.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}.menu button{min-height:105px;text-align:right;padding:17px;background:linear-gradient(145deg,#2d1a2b,#1c111e);border:1px solid #ffffff18;border-radius:20px;color:white}.menu b{display:block;font-size:17px;margin:7px 0}.menu span{font-size:27px}.menu small{color:var(--muted)}
+.card{padding:24px;margin:15px 0;animation:appear .3s ease}.card h2,.panel h3{color:#ff91c8;margin-top:0}.pagehead{text-align:center;padding:10px 8px 18px}.pagehead h2{color:var(--gold)}.pagehead p{color:var(--muted);line-height:1.8}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tile{padding:16px;text-align:center;background:#241624;border:1px solid #ffffff18;border-radius:18px;color:#fff;min-height:105px}.tile .emoji{font-size:30px;display:block;margin-bottom:8px}.tile small{color:var(--muted)}
+.panel{padding:20px;margin:12px 0;line-height:1.9}.letter{white-space:pre-line;line-height:2.15;color:#ffe6f2;font-size:16px}.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.gallery img{width:100%;height:190px;object-fit:cover;border-radius:16px;border:1px solid #ff80bc77;background:#160e18}
+.memory{border-right:2px solid #ff6eae;padding:3px 16px 17px;margin:12px 5px}.memory b{color:#ff9bc9}.center{text-align:center}.actions{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:15px}
+.modal{position:fixed;inset:0;background:#000b;display:grid;place-items:center;padding:18px;z-index:10}.modalbox{width:min(500px,100%);background:#251525;border:1px solid #ffffff30;border-radius:22px;padding:25px;text-align:center;box-shadow:0 20px 70px #000b}.modalbox h3{color:var(--gold)}
+.heart{position:fixed;bottom:-30px;color:#ff5ba9;animation:float 8s linear forwards;pointer-events:none;z-index:0}
+@keyframes float{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+footer{text-align:center;color:#bd8ba8;font-size:12px;margin-top:30px}
+@media(min-width:650px){.menu{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:480px){.lock{padding:25px 19px}.gallery img{height:145px}.card{padding:19px}.top{align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<section id="gate">
+ <div class="lock">
+  <div class="crown">👑</div><div class="english">Our Love Story</div>
+  <p class="sub">مفاجأة صغيرة معمولة مخصوص عشانك يا ياسو ❤️</p>
+  <p>علشان تفتحي هديتك.. اكتبي كلمة السر ✨</p>
+  <input id="pass" type="password" placeholder="كلمة السر" autocomplete="off" onkeydown="if(event.key==='Enter')unlock()">
+  <button class="btn" onclick="unlock()">❤️ افتحي المفاجأة</button>
+  <div id="error" class="error"></div><div class="hint">تلميح صغير: تاريخ مميز عندنا 💗</div>
+ </div>
+</section>
+<main id="app" class="hidden">
+ <div class="top"><div class="brand">♡ AHMED & MARYAM</div><button class="homebtn" onclick="showPage('home')">⌂ الرئيسية</button></div>
+ <section id="home" class="page">
+  <header class="hero"><div class="crown">👑🌷</div><h1>أهلاً بأجمل ياسو</h1><p>من أحمد.. ليكي إنتِ وبس ❤️<br>كل ركن هنا وراه مفاجأة صغيرة معمولة بكل حب.</p><div class="sub">صُنع مخصوص علشانك ♡</div></header>
+  <div class="menu">
+   <button onclick="showPage('gifts')"><span>🎁</span><b>صندوق الهدايا</b><small>12 مفاجأة مستنياكي</small></button>
+   <button onclick="showPage('games')"><span>🎮</span><b>ركن الألعاب</b><small>العبي واختبري حظك</small></button>
+   <button onclick="showPage('gallery')"><span>📸</span><b>معرض الصور</b><small>صور ولحظات حلوة</small></button>
+   <button onclick="showPage('letter')"><span>💌</span><b>جواب مخصوص</b><small>كلام من القلب</small></button>
+   <button onclick="showPage('memories')"><span>📖</span><b>دفتر الذكريات</b><small>حكايتنا ولحظاتنا</small></button>
+   <button onclick="showPage('surprise')"><span>🌟</span><b>المفاجأة الأخيرة</b><small>رسالة صغيرة ليكي</small></button>
+  </div>
+ </section>
+ <section id="gifts" class="page hidden"><div class="pagehead"><h2>🎁 صندوق الهدايا</h2><p>12 هدية صغيرة، وكل واحدة جواها حاجة حلوة ليكي ♡</p></div><div class="grid" id="giftGrid"></div><p class="center sub" id="giftCount">اكتشفتي 0 من 12 هدية</p></section>
+ <section id="games" class="page hidden"><div class="pagehead"><h2>🎮 ركن الألعاب</h2><p>وقت اللعب والتسلية! اختاري لعبة.</p></div>
+  <div class="grid">
+   <button class="tile" onclick="game('quiz')"><span class="emoji">💞</span>اختبار أحمد وياسو</button>
+   <button class="tile" onclick="game('memory')"><span class="emoji">🧠</span>لعبة الذاكرة</button>
+   <button class="tile" onclick="game('luck')"><span class="emoji">🎲</span>اختاري رقم</button>
+   <button class="tile" onclick="game('mood')"><span class="emoji">🌈</span>اختاري مزاجك</button>
+  </div><div class="panel center" id="gameArea"><h3>جاهزة؟</h3><p>اختاري لعبة من فوق وابدئي.</p></div>
+ </section>
+ <section id="gallery" class="page hidden"><div class="pagehead"><h2>📸 معرض الصور</h2><p>صور ولحظات دافية مخصوص لهديتك.</p></div>
+  <div class="gallery">
+   <img src="https://d.top4top.io/p_3984skg9y0.jpg" alt="الصورة الأولى">
+   <img src="https://l.top4top.io/p_3984uwo900.jpg" alt="الصورة الثانية">
+   <img src="https://e.top4top.io/p_39844ijb10.jpg" alt="الصورة الثالثة">
+   <img src="https://f.top4top.io/p_3984wwvqy0.jpg" alt="الصورة الرابعة">
+  </div><p class="sub center">لو صورة مش بتظهر، اتأكدي إن رابطها مباشر وشغال.</p>
+ </section>
+ <section id="letter" class="page hidden"><div class="pagehead"><h2>💌 جواب من أحمد</h2><p>افتحي الظرف واقريه براحتك.</p></div><div class="panel center"><div style="font-size:55px">✉️</div><button class="btn gold" onclick="toggle('letterText')">افتحي الجواب</button>
+  <div id="letterText" class="letter hidden" style="text-align:right;margin-top:20px">يا ياسو، ❤️
+
+مش عارف أبدأ كلامي منين، بس عارف إني كنت عايز أعملك حاجة مختلفة، حاجة كل ما تدخليها تلاقي فيها تفصيلة صغيرة تفرحك وتفكرك إن فيه حد حب يخصص وقت ومجهود علشان يشوف ابتسامتك.
+
+يمكن الموقع ده مجرد صفحات وألوان وألعاب، لكن كل ركن فيه معمول بنية حلوة، وكل كلمة فيه بتقول إنك إنسانة تستاهل الكلام الطيب والاهتمام والفرحة. أتمنى لما تفتحيه تلاقي سبب صغير يخلي يومك ألطف، حتى لو كنتِ مشغولة أو يومك طويل.
+
+عايزك تفضلي دايمًا واثقة في نفسك، وفي جمال روحك، وفي أحلامك. متقلليش أبدًا من أي خطوة بتعمليها، لأن كل خطوة صغيرة بتقربك من الحاجة اللي نفسك توصليلها. افرحي بنجاحك، وادي لنفسك فرصة ترتاح، ومتضغطيش على نفسك علشان ترضي أي حد.
+
+ولو سألتيني إيه أجمل حاجة في الهدية دي؟ هقولك إنها اتعملت مخصوص علشانك، وإنّي أتمنى تفتكري دايمًا إنك تستاهلي أيام حلوة، وضحكة من القلب، وراحة بال، ونجاحات كتير.
+
+خلي الرسالة دي ذكرى لطيفة عندك، وافتحيها كل ما تحتاجي كلمة تشجيع أو ابتسامة.
+
+من أحمد، بكل الود والتقدير ♡</div>
+ </div></section>
+ <section id="memories" class="page hidden"><div class="pagehead"><h2>📖 دفتر الذكريات</h2><p>كل حكاية حلوة تستاهل مكان يتكتب فيه.</p></div>
+  <div class="panel"><h3>🌸 28 / 12 — أول الحكاية</h3><p>تاريخ له مكانة خاصة.. ورقم مش بنساه. كل بداية جميلة بتبدأ بتفصيلة صغيرة، وكفاية إن التفصيلة دي بقت ذكرى مميزة.</p></div>
+  <div class="panel"><h3>✨ لحظاتنا</h3><p>الكلام الحلو، الضحكة، الاهتمام، والمواقف البسيطة… ساعات هي دي الحاجات اللي بتفضل في القلب.</p></div>
+  <div class="panel"><h3>🌙 أمنية جاية</h3><p>إن الأيام الجاية تكون مليانة راحة ونجاح وفرح وتحقيق أحلام.</p></div>
+ </section>
+ <section id="surprise" class="page hidden"><div class="pagehead"><h2>🌟 المفاجأة الأخيرة</h2><p>وصلتي لآخر ركن… بس لسه فيه رسالة مخصوص ليكي.</p></div><div class="panel center"><div style="font-size:65px">🎁</div><h3>مستعدة للمفاجأة يا ياسو؟</h3><p>فيه كلام متخبي هنا، مش هتشوفيه غير لما تضغطي على الزرار.</p><button class="btn gold" onclick="revealFinal()">اكشفي المفاجأة 💗</button>
+  <div id="finalReveal" class="letter hidden" style="text-align:right;margin-top:22px">يا ياسو، ❤️
+
+دي آخر صفحة في الموقع، لكن أتمنى تكون بداية لذكريات حلوة كتير. حبيت أقولك إنك تستاهلي كل حاجة جميلة: أيام هادية، وضحكة صافية، ونجاح يفرح قلبك، وأحلام تتحقق واحدة واحدة.
+
+يمكن مش كل يوم بيكون مثالي، وممكن ساعات نتعب أو نحتار، بس متنسيش إن عندك قدرة تبدأي من جديد وتكملي بطريقتك. خليكي فخورة بنفسك، ودايمًا اختاري اللي يريح قلبك ويحافظ على سعادتك.
+
+عملتلك العالم الصغير ده علشان يكون ذكرى لطيفة، وكل ما ترجعي له تفتكري إن فيه حد تمنى لك الخير والفرحة من قلبه.
+
+شكرًا إنك وصلتي لآخر مفاجأة… أتمنى تكون رسمت ابتسامة على وشك.
+
+من أحمد إلى ياسو ♡
+<div class="center" style="color:var(--gold);font-size:22px;margin-top:15px">You deserve all the beautiful things ✨</div></div>
+ </div></section>
+ <footer>Made with ♡ by Ahmed for Yaso</footer>
+</main>
+<div id="modal" class="modal hidden" onclick="if(event.target===this)closeModal()"><div class="modalbox"><h3 id="modalTitle"></h3><p id="modalText" style="line-height:2"></p><button class="btn" onclick="closeModal()">حلوة أوي 💗</button></div></div>
+<script>
+const PASSWORDS=['28/12'];
+function unlock(){const v=document.getElementById('pass').value.trim();if(PASSWORDS.includes(v)){document.getElementById('gate').classList.add('hidden');document.getElementById('app').classList.remove('hidden');showPage('home');hearts(12)}else document.getElementById('error').textContent='مش دي كلمة السر.. جربي تاني يا ياسو 💗'}
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'})}
+function toggle(id){document.getElementById(id).classList.toggle('hidden')}
+function openModal(title,text){document.getElementById('modalTitle').textContent=title;document.getElementById('modalText').textContent=text;document.getElementById('modal').classList.remove('hidden')}
+function closeModal(){document.getElementById('modal').classList.add('hidden')}
+const gifts=[
+['🌷','هدية الورد','زي الورد، أتمنى أيامك تفضل مليانة ألوان وفرحة.'],['⭐','نجمة ليكي','افتكري دايمًا إن ليكي نورك الخاص ومحدش شبهك.'],['🍫','شوكولاتة','رسالة سكر: يومك يبقى جميل وخفيف على قلبك.'],['🧸','دبدوب','لو اليوم كان طويل، خدي استراحة وافتكري إنك تستاهلي الراحة.'],['🎧','أغنية','اختاري أغنية بتحبيها وخليها soundtrack ليوم لطيف.'],['🦋','فراشة','كل يوم فرصة لبداية جديدة وتغيير جميل.'],['🌙','قمر','حتى في الأيام الهادية، خلي عندك أمل في بكرة.'],['💎','جوهرة','قيمتك مش محتاجة إثبات، انتي مميزة بطريقتك.'],['🎀','مفاجأة','أتمنى تلاقي حاجة صغيرة النهارده تفرح قلبك.'],['☀️','شمس','صباحك نور وراحة بال ونجاح.'],['🍓','فراولة','خلي للحياة طعم حلو، وادي لنفسك وقت تستمتعي.'],['💌','رسالة سرية','أجمل هدية إنك تفضلي مؤمنة بنفسك وبأحلامك.']
+];
+const openedGifts=new Set();
+document.getElementById('giftGrid').innerHTML=gifts.map((g,i)=>`<button class="tile" onclick="giftOpen(${i})"><span class="emoji">${g[0]}</span>${g[1]}</button>`).join('');
+function giftOpen(i){if(!openedGifts.has(i)){openedGifts.add(i);document.getElementById('giftCount').textContent=`اكتشفتي ${openedGifts.size} من 12 هدية`}openModal(gifts[i][1],gifts[i][2])}
+const loveQuiz=[
+['لو يوم ياسو كان طويل، إيه أحلى حاجة ممكن تفرحها؟',['كلمة حلوة واهتمام','هدية كبيرة','تسيبها ترتاح شوية'],['الكلمة الحلوة ساعات بتفرق أكتر من أي حاجة… أتمنى يومك دايمًا ينتهي براحة وابتسامة يا ياسو 💗','الهدايا حلوة، بس فرحتك وراحتك أهم من أي هدية 🎁','الراحة مهمة جدًا، خدي وقتك واهتمي بنفسك… انتي تستاهلي الهدوء 🌷']],
+['إيه أكتر حاجة تستاهلها ياسو؟',['النجاح والفرحة','راحة البال','كل الحاجات الحلوة'],['أتمنى أشوفك دايمًا فخورة بكل خطوة بتعمليها ⭐','راحة بالك مهمة، ومتسمحيش لزحمة الأيام تنسيكي نفسك 🌙','الإجابة دي هي الصح فعلًا… تستاهلي الخير والفرح والنجاح وراحة البال كلهم 💞']],
+['لو هنختار ذكرى نحتفظ بيها، نختار إيه؟',['ضحكة من القلب','كلام طويل','موقف بسيط بس مميز'],['الضحكة الحقيقية بتفضل في الذاكرة 😊','الكلام الحلو بيفضل أثره، خصوصًا لما يكون صادق ومن القلب 💌','التفاصيل الصغيرة ساعات بتبقى أغلى الذكريات 🦋']],
+['إيه الرسالة اللي أحمد يحب يوصلها لياسو؟',['خليكي واثقة في نفسك','متبطليش تحلمي','انتي تستاهلي كل خير'],['ثقي في نفسك وفي قدراتك 💎','أحلامك تستاهل السعي، وخطوة صغيرة كل يوم ممكن تعمل فرق كبير ✨','دي رسالة أحمد ليكي فعلًا: أتمنى لك كل خير وفرحة ونجاح يا ياسو 💗']],
+['لو ياسو اختارت لون ليومها، يكون إيه؟',['وردي 🌸','دهبي ✨','سماوي ☁️'],['يوم وردي مليان رقة وابتسامات 🌸','دهبي يليق بالأيام اللي فيها إنجازات ولمعة أمل ⭐','سماوي وهدوء وراحة بال… يا رب كل أيامك تبقى صافية ☁️']],
+['إيه أحسن طريقة نحتفل بيها بإنجاز صغير؟',['نفرح بيه ونقدّر نفسنا','نخطط للخطوة الجاية','الاتنين مع بعض'],['لازم تفرحي بنفسك، لأن كل إنجاز مهما كان صغير يستحق التقدير 🎉','التخطيط حلو، بس متنسيش تستمتعي باللي وصلتي له دلوقتي 🌷','بالضبط! نفرح بالخطوة ونستعد للي بعدها… واحدة واحدة توصلي للي نفسك فيه 💪']],
+['لو ياسو محتاجة تشجيع، تسمع إيه؟',['انتي قدها','خديها خطوة خطوة','أنا فخور بمحاولتك'],['انتي قدها، وعندك القدرة تتعلمي وتكملي بطريقتك 💗','مش لازم تعملي كل حاجة مرة واحدة… خطوة واحدة كفاية كبداية 🦋','المحاولة نفسها حاجة تستحق التقدير، حتى قبل النتيجة ⭐']],
+['إيه أجمل حاجة في التفاصيل البسيطة؟',['إنها صادقة','إنها بتفضل في الذاكرة','إنها بتعمل فرحة من غير مناسبة'],['أجمل التفاصيل هي اللي طالعة من القلب من غير تكلف 💌','ممكن تفصيلة صغيرة تفضل ذكرى جميلة سنين 🌙','مش لازم نستنى مناسبة علشان نفرح حد… الفرحة الحلوة تنفع في أي وقت 🎀']]
+];
+let quizIndex=0;
+function game(type){
+ const a=document.getElementById('gameArea');
+ if(type==='quiz'){quizIndex=0;showQuiz();return}
+ if(type==='memory'){
+  const vals=['🌷','⭐','💗','🦋','🌙','🎀'];const deck=[...vals,...vals].sort(()=>Math.random()-.5);
+  window.memDeck=deck;window.memOpen=[];window.memMatched=[];
+  a.innerHTML='<h3>طابقي كل رمزين متشابهين</h3><div class="grid">'+deck.map((x,i)=>`<button class="tile" id="m${i}" onclick="flip(${i})">❔</button>`).join('')+'</div><p id="memResult">اختاري كارتين، وركزي كويس… 🧠💗</p>';return
+ }
+ if(type==='luck'){const msgs=['انتي قد أي تحدي، وخطواتك الصغيرة بتقربك من أحلامك 💪','خدي نفس وادي لنفسك فرصة ترتاح… مش لازم كل حاجة تحصل مرة واحدة 🌷','فيه حاجات حلوة كتير مستنياكي، خلي الأمل جواكي ⭐','افتخري بنفسك حتى لو الطريق طويل، انتي بتتقدمي 💗','ابتسمي لنفسك النهارده، انتي تستاهلي يوم لطيف ☀️','أحلامك تستاهل المحاولة، ومتقلليش أبدًا من قدراتك 🦋'];const n=Math.floor(Math.random()*6);a.innerHTML=`<h3>رقمك النهارده هو ${n+1} 🎲</h3><p style="line-height:2">${msgs[n]}</p><button class="btn" onclick="game('luck')">اختاري رقم تاني</button>`;return}
+ if(type==='mood'){a.innerHTML='<h3>إيه إحساسك دلوقتي يا ياسو؟ 🌈</h3><div class="actions">'+['😊 مبسوطة','😴 تعبانة','🥺 محتاجة تشجيع','🤩 متحمسة'].map((x,i)=>`<button class="btn alt" onclick="mood(${i})">${x}</button>`).join('')+'</div><p id="moodResult" style="line-height:2"></p>'}
+}
+function showQuiz(){const a=document.getElementById('gameArea');if(quizIndex>=loveQuiz.length){a.innerHTML=`<div style="font-size:45px">🏆💗</div><h3>خلصتي الاختبار يا ياسو!</h3><p>جاوبتي على ${loveQuiz.length} أسئلة. كل إجابة ليها رسالة لطيفة مخصوص ليكي.</p><p>أتمنى تفضلي دايمًا مبسوطة وواثقة في نفسك.</p><button class="btn gold" onclick="game('quiz')">العبي من جديد</button>`;return}
+ const q=loveQuiz[quizIndex];a.innerHTML=`<p style="color:var(--gold)">السؤال ${quizIndex+1} من ${loveQuiz.length}</p><h3>${q[0]}</h3><div class="actions">${q[1].map((x,i)=>`<button class="btn alt" onclick="quizPick(${i})">${x}</button>`).join('')}</div><div id="quizFeedback" class="letter" style="margin-top:18px"></div>`}
+function quizPick(i){const q=loveQuiz[quizIndex],f=document.getElementById('quizFeedback');f.textContent=q[2][i];document.querySelectorAll('#gameArea .actions button').forEach(b=>b.disabled=true);const next=document.createElement('button');next.className='btn gold';next.textContent=quizIndex===loveQuiz.length-1?'شوفي النتيجة 💝':'السؤال اللي بعده ←';next.onclick=()=>{quizIndex++;showQuiz()};f.append(document.createElement('br'),next)}
+function mood(i){const m=['خلي الفرحة دي تكمل يومك، وتشاركيها مع اللي بتحبيهم 💗','خدي راحة صغيرة واهتمي بنفسك شوية 🌷','انتي أقوى مما تتخيلي، خطوة واحدة كفاية دلوقتي 💪','استغلي الحماس ده في حاجة بتحبيها، وهتبدعي ✨'];document.getElementById('moodResult').textContent=m[i]}
+function flip(i){if(window.memMatched.includes(i)||window.memOpen.some(o=>o.i===i)||window.memOpen.length===2)return;const x=window.memDeck[i];document.getElementById('m'+i).textContent=x;window.memOpen.push({i,x});if(window.memOpen.length===2){const [a,b]=window.memOpen;if(a.x===b.x){window.memMatched.push(a.i,b.i);window.memOpen=[];document.getElementById('memResult').textContent=window.memMatched.length===12?'برافو! كسبتي اللعبة كلها 🎉':'ممتاز! لقيتي زوج متشابه.'}else{setTimeout(()=>{document.getElementById('m'+a.i).textContent='❔';document.getElementById('m'+b.i).textContent='❔';window.memOpen=[]},800)}}}
+function revealFinal(){document.getElementById('finalReveal').classList.remove('hidden');hearts(16)}
+function hearts(count=16){for(let i=0;i<count;i++){const h=document.createElement('span');h.className='heart';h.textContent=['❤','💗','💕','✨'][Math.floor(Math.random()*4)];h.style.left=Math.random()*100+'%';h.style.animationDelay=Math.random()*2+'s';h.style.fontSize=(16+Math.random()*22)+'px';document.body.appendChild(h);setTimeout(()=>h.remove(),8500)}}
+setInterval(()=>{const h=document.createElement('span');h.className='heart';h.textContent=['♡','💗','✦'][Math.floor(Math.random()*3)];h.style.left=Math.random()*100+'vw';h.style.fontSize=(14+Math.random()*18)+'px';document.body.appendChild(h);setTimeout(()=>h.remove(),8000)},1600);
+</script>
+</body>
+</html>
